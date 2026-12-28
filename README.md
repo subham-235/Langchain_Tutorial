@@ -1,29 +1,83 @@
-# LangChain Tutorials & RAG Projects
+<div align="center">
 
-A collection of hands-on Jupyter notebooks and small apps covering core LangChain workflows — from data ingestion and text splitting to embeddings, vector stores, LCEL chains, LangServe APIs, and conversational RAG with chat history.
+<!-- Animated Wave Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:4f46e5,100:06b6d4&height=210&section=header&text=LangChain%20%26%20LangGraph%20Lab&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=From%20Data%20Ingestion%20%E2%86%92%20RAG%20%E2%86%92%20Agentic%20AI%20%E2%86%92%20Production%20Apps&descAlignY=60&descSize=17" alt="LangChain and LangGraph Lab Banner"/>
 
-## Repository Structure
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/subham-235/Langchain_Tutorial">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Hands-on+LangChain+v1+%26+LangGraph+Crash+Course+%F0%9F%9A%80;Powered+by+Groq+%E2%80%A2+Google+Gemini+%E2%80%A2+Ollama+%E2%80%A2+HuggingFace;Multimodal+RAG+%E2%80%A2+Multi-Agent+Systems+%E2%80%A2+LangGraph+Studio;Conversational+PDF+Chatbots+with+Memory+%26+LangSmith+Tracing" alt="Typing SVG"/>
+</a>
 
-| Folder | Description |
-| --- | --- |
-| `1.1-openai/` | OpenAI getting started notebook and a simple RAG app (`1.1.1-GettingStarted.ipynb`, `1.1.2-Simpleapp.ipynb`) |
-| `1.2-ollama/` | Ollama notebook and a Streamlit demo app using `gemma:2b` (`app.py`) |
-| `3.2-DataIngestion/` | Document loaders (text, PDF, web, ArXiv, Wikipedia) with sample files (`speech.txt`, `attention.pdf`, `records.xml`) |
-| `3.3-Data Trnasformer/` | Text splitters (`RecursiveCharacterTextSplitter`, `CharacterTextSplitter`, `HTMLHeaderTextSplitter`, `RecursiveJsonSplitter`) |
-| `4-Embeddings/` | Embeddings with OpenAI, Ollama, and HuggingFace (`all-MiniLM-L6-v2`) |
-| `5-VectorStore/` | Vector stores with FAISS and Chroma |
-| `6-NewOne/` | Duplicate starter copies of the `1.1-openai/` and `1.2-ollama/` examples |
-| `7-GroqChatbot/` | LCEL translation app with Groq (`openai/gpt-oss-120b`), FastAPI + LangServe (`serve.py`), and a Streamlit client (`client.py`) |
-| `8-ChatBotWithHistory/` | Stateful chatbots (`1-chatbots.ipynb`), vector retrievers (`vectorretriever.ipynb`), and conversational Q&A RAG (`conversationqa.ipynb`) |
-| `9-Langchain_Updated/` | LangChain v1 notebooks updated for Groq & Gemini (`1-langchainintro.ipynb`–`6-middleware.ipynb`: agents, model integration, tools, messages, structured output, summarization & HITL middleware) |
-| `10-Langraph/` | Agentic LangGraph crash course (`1-BasicChatbot/`, `2-HumanAssistance/`, `3-Debugging/` with LangGraph Studio config, `4-Multimodal/` CLIP + FAISS + Groq vision RAG, and `Agents/` multi-agent workflows) |
+<br/>
 
-## Setup
+<!-- Animated / Crisp Repo Badges -->
+<p>
+  <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11"/>
+  <img src="https://img.shields.io/badge/LangChain-1.7.0-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain 1.7.0"/>
+  <img src="https://img.shields.io/badge/LangGraph-1.3.4-4F46E5?style=for-the-badge&logo=graphql&logoColor=white" alt="LangGraph 1.3.4"/>
+  <img src="https://img.shields.io/badge/Groq-openai%2Fgpt--oss--120b-F55036?style=for-the-badge&logo=zap&logoColor=white" alt="Groq"/>
+  <img src="https://img.shields.io/badge/Gemini-2.5%20Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/FAISS%20%26%20Chroma-Vector%20Stores-7C3AED?style=flat-square" alt="Vector Stores"/>
+  <img src="https://img.shields.io/badge/Streamlit-1.68.0-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/FastAPI-LangServe-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/HuggingFace-MiniLM%20%26%20CLIP-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace"/>
+  <img src="https://img.shields.io/badge/LangSmith-Traced-0EA5E9?style=flat-square" alt="LangSmith"/>
+  <img src="https://img.shields.io/github/last-commit/subham-235/Langchain_Tutorial?style=flat-square&color=10B981" alt="Last Commit"/>
+</p>
 
-### 1. Create and activate a virtual environment
+<br/>
 
-Python 3.11 is recommended for compatibility with the LangChain and vector store dependencies:
+<!-- Animated Local SVG Pipeline Diagram -->
+<img src="./assets/rag-flow.svg" alt="Animated End-to-End RAG and Agentic LangGraph Pipeline" width="100%"/>
 
+</div>
+
+<br/>
+
+## 🌈 Overview
+
+A complete, hands-on learning repository covering modern **LangChain v1** and **LangGraph** workflows — updated to run cleanly with **Groq**, **Google Gemini**, **Ollama**, and local **HuggingFace / CLIP** embeddings.
+
+Every folder builds up step by step, from loading raw text and PDFs all the way to **multimodal vision RAG**, **multi-agent supervisors**, **human-in-the-loop approvals**, **LangGraph Studio debugging**, and **Streamlit + FastAPI deployment**.
+
+---
+
+## 🗂️ Repository Roadmap
+
+| # | Folder | What's Inside |
+| :-: | --- | --- |
+| **01** | `1.1-openai/` | Getting started & simple RAG app (`1.1.1-GettingStarted.ipynb`, `1.1.2-Simpleapp.ipynb`) |
+| **02** | `1.2-ollama/` | Ollama notebook + Streamlit demo with `gemma:2b` (`app.py`) |
+| **03** | `3.2-DataIngestion/` | Document loaders — Text, PDF, Web, ArXiv, Wikipedia (`speech.txt`, `attention.pdf`, `records.xml`) |
+| **04** | `3.3-Data Trnasformer/` | Splitters — `RecursiveCharacter`, `Character`, `HTMLHeader`, `RecursiveJson` |
+| **05** | `4-Embeddings/` | Embeddings with OpenAI, Ollama, and HuggingFace (`all-MiniLM-L6-v2`) |
+| **06** | `5-VectorStore/` | Vector databases with **FAISS** and **Chroma** |
+| **07** | `6-NewOne/` | Duplicate starter copies of `1.1-openai/` and `1.2-ollama/` |
+| **08** | `7-GroqChatbot/` | LCEL translation chain with Groq, **FastAPI + LangServe** (`serve.py`), and Streamlit client (`client.py`) |
+| **09** | `8-ChatBotWithHistory/` | Stateful chatbots, vector retrievers, and conversational RAG (`conversationqa.ipynb`) |
+| **10** | `9-Langchain_Updated/` | **LangChain v1** notebooks updated for Groq & Gemini: agents, model integration, tools, messages, structured output, summarization & HITL middleware |
+| **11** | `10-Langraph/` | **Agentic LangGraph Crash Course**: basic chatbot + Tavily, human-in-the-loop interrupts, LangGraph Studio debugging, multimodal CLIP + FAISS + Groq vision RAG, and multi-agent supervisor |
+| **12** | `11-QnA_Chatbot/` | Interactive Streamlit Q&A chatbots — **Groq** (`2-OpenAI Chatbot/app.py`, LangSmith traced) & **Ollama** (`3-Ollama Chatbot/app.py`) |
+| **13** | `12-RAG_QnA_Chatbot/` | Research paper **RAG Document Q&A** apps (`app_huggingfaceembedding.py`, `main.py`) with FAISS, HuggingFace embeddings & Groq |
+| **14** | `13-ChatbotWithHistory/` | **Conversational PDF Q&A** Streamlit app with upload, Chroma, session memory & empty-PDF guard (`4.1-RAG Q&A Conversation/app.py`) |
+
+---
+
+## ⚡ Quick Start
+
+<details open>
+<summary><b>1. Activate your Python 3.11 environment</b></summary>
+
+<br/>
+
+Using **conda** (`venv311`):
+```cmd
+conda activate C:\Users\deysu\OneDrive\Desktop\GenAi\Langchain\venv311
+```
+
+Or create a fresh virtual environment:
 ```bash
 python -m venv venv311
 # Windows (PowerShell)
@@ -31,78 +85,108 @@ python -m venv venv311
 # macOS / Linux
 source venv311/bin/activate
 ```
+</details>
 
-### 2. Install dependencies
+<details>
+<summary><b>2. Install dependencies</b></summary>
+
+<br/>
 
 ```bash
 pip install -r requirements.txt
-```
-
-For the FastAPI/LangServe app under `7-GroqChatbot/`:
-
-```bash
 pip install -r 7-GroqChatbot/requirements.txt
-```
-
-For Google Gemini, Tavily web search, and local LangGraph Studio (`langgraph dev`):
-
-```bash
 pip install langchain-google-genai langchain-tavily "langgraph-cli[inmem]"
 ```
+</details>
 
-### 3. Configure environment variables
+<details>
+<summary><b>3. Configure <code>.env</code> (root folder)</b></summary>
 
-Create a `.env` file in the project root (ignored by `.gitignore`) with the keys needed for the notebooks/apps you run:
+<br/>
+
+Create a `.env` file in the repository root *(automatically ignored by `.gitignore`)*:
 
 ```env
+# LLM & Search Providers
 GROQ_API_KEY=your_groq_api_key
 GOOGLE_API_KEY=your_google_api_key
 TAVILY_API_KEY=your_tavily_api_key
 HF_TOKEN=your_huggingface_token
+
+# Optional (legacy notebooks)
 OPENAI_API_KEY=your_openai_api_key
-LANGCHAIN_API_KEY=your_langsmith_api_key
-LANGCHAIN_PROJECT=your_project_name
+
+# LangSmith Observability (LANGSMITH_* takes precedence in langsmith 0.18+)
 LANGSMITH_API_KEY=your_langsmith_api_key
 LANGSMITH_TRACING=true
 LANGSMITH_PROJECT=TestProject
+LANGCHAIN_API_KEY=your_langsmith_api_key
+LANGCHAIN_PROJECT=GenAIWithOpenAi
 ```
 
-> Do not commit `.env` or print API keys in notebook outputs.
+> ⚠️ Never commit `.env`, uploaded PDFs (`temp.pdf`), or notebook outputs containing API keys.
+</details>
 
-## Running the Apps
+---
 
-### Ollama + Streamlit demo
-```bash
-streamlit run 1.2-ollama/app.py
-```
+## 🚀 Running the Apps
 
-### Groq + FastAPI / LangServe translation API
-Start the server:
-```bash
-python 7-GroqChatbot/serve.py
-```
-The API exposes `/chain` on `http://127.0.0.1:8000`. In a second terminal, launch the Streamlit client:
-```bash
-streamlit run 7-GroqChatbot/client.py
-```
+Activate `venv311` first so short commands (`streamlit`, `langgraph`) work anywhere.
 
-### LangGraph Studio (local dev server)
-Run from `10-Langraph/Agentic-LanggraphCrash-course-main/3-Debugging` (where `langgraph.json` lives):
-```powershell
-cd 10-Langraph\Agentic-LanggraphCrash-course-main\3-Debugging
-langgraph dev
-```
-If `venv311\Scripts` is not on your `PATH`, invoke `langgraph.exe` directly:
-```cmd
-C:\Users\deysu\OneDrive\Desktop\GenAi\Langchain\venv311\Scripts\langgraph.exe dev
-```
+| App | Command |
+| --- | --- |
+| **Ollama + Streamlit Demo** | `streamlit run 1.2-ollama/app.py` |
+| **Groq Q&A Chatbot (LangSmith Traced)** | `cd "11-QnA_Chatbot/2-OpenAI Chatbot" && streamlit run app.py` |
+| **RAG Document Q&A (FAISS + HF)** | `cd "12-RAG_QnA_Chatbot/4-RAG Document Q&A" && streamlit run main.py` |
+| **Conversational PDF Q&A (Chroma + History)** | `cd "13-ChatbotWithHistory/4.1-RAG Q&A Conversation" && streamlit run app.py` |
+| **FastAPI + LangServe Server** | `python 7-GroqChatbot/serve.py` *(exposes `/chain` on `127.0.0.1:8000`)* |
+| **LangServe Streamlit Client** | `streamlit run 7-GroqChatbot/client.py` |
+| **LangGraph Studio (Local Dev)** | `cd "10-Langraph/Agentic-LanggraphCrash-course-main/3-Debugging" && langgraph dev` |
 
-## Notes on LangChain & LangGraph Versions
+> **Windows tip:** If `venv311\Scripts` isn't on `PATH`, prefix commands with `C:\Users\deysu\OneDrive\Desktop\GenAi\Langchain\venv311\Scripts\`.
 
-- Verified on `venv311` (Python `3.11.18`) with `langchain 1.7.0`, `langchain-core 1.9.5`, `langchain-groq 1.2.1`, `langchain-google-genai 4.6.1`, `langchain-huggingface 1.3.0`, `langchain-chroma 1.2.0`, `langchain-classic 1.1.0`, `langchain-tavily 0.2.18`, `langgraph 1.3.4`, `langgraph-cli 0.5.2`, and `transformers 5.27.1`.
-- `8-ChatBotWithHistory/conversationqa.ipynb` uses `langchain_classic.chains` (replacing the removed `langchain.chains` module in LangChain 1.x) and `langchain_core.chat_history.InMemoryChatMessageHistory`.
-- `9-Langchain_Updated/` and `10-Langraph/` use Groq models (`groq:openai/gpt-oss-120b` for text, tools, and agents; `groq:qwen/qwen3.8-27b` for multimodal/vision in `4-Multimodal/1-multimodalopenai.ipynb`).
-- `4-Multimodal/1-multimodalopenai.ipynb` handles `transformers 5.x` returning `BaseModelOutputWithPooling` from `CLIPModel.get_text_features()` / `get_image_features()` via `.pooler_output`, caps vision inputs at 3 images per request (Groq limit), and uses `import pymupdf as fitz`.
-- `Agents/multiaiagent.ipynb` uses `langchain_tavily.TavilySearch`, `langchain.agents.create_agent`, wires the `execute_tools` node between `researcher` and `writer`, and passes `{"messages": [...]}` to `MessagesState` graphs.
-- Some earlier notebooks still reference legacy imports such as `langchain.chains`, `langchain_community.embeddings.OllamaEmbeddings`, or `langchain_community.vectorstores.Chroma`.
-- Generated local vector databases (`chroma_db/`, `faiss_index/`), LangGraph dev state (`.langgraph_api/`), and virtual environments (`venv/`, `venv311/`) are excluded via `.gitignore`.
+---
+
+## 🧠 Verified Models & Compatibility Notes
+
+<img align="right" src="https://img.shields.io/badge/Tested%20on-venv311%20%7C%20Python%203.11.18-0f172a?style=flat-square&logo=python&logoColor=38BDF8" alt="Tested environment"/>
+
+| Use Case | Model | Notes |
+| --- | --- | --- |
+| **Text, Tools, Agents & RAG** | `groq:openai/gpt-oss-120b` | Active replacement for decommissioned `llama3-8b-8192`, `llama-3.1-8b-instant`, and `Gemma2-9b-It` |
+| **Multimodal / Vision RAG** | `groq:qwen/qwen3.8-27b` | Native `image_inputs: True` (max 3 images/request, 2,048 input tokens/image) |
+| **Alternative Cloud LLM** | `google_genai:gemini-2.5-flash` | Used in `9-Langchain_Updated/updatedlangchain/2-modelintegration.ipynb` |
+| **Local Embeddings** | `all-MiniLM-L6-v2` | Free local HuggingFace sentence embeddings |
+| **Unified Image + Text Embeddings** | `openai/clip-vit-base-patch32` | Free local HuggingFace CLIP model (no OpenAI key required) |
+
+### Key Package Versions (`venv311`)
+- `langchain 1.7.0` · `langchain-core 1.9.5` · `langchain-classic 1.1.0` · `langchain-groq 1.2.1`
+- `langchain-google-genai 4.6.1` · `langchain-huggingface 1.3.0` · `langchain-chroma 1.2.0` · `langchain-tavily 0.2.18`
+- `langgraph 1.3.4` · `langgraph-cli 0.5.2` · `transformers 5.27.1` · `streamlit 1.68.0` · `opentelemetry-* 1.45.3`
+
+### Important Migration Fixes Included
+- **`langchain.chains` → `langchain_classic.chains`** in LangChain 1.x RAG apps (`conversationqa.ipynb`, `12-RAG_QnA_Chatbot/`, `13-ChatbotWithHistory/`).
+- **`langchain.text_splitter` → `langchain_text_splitters`**, **`langchain.prompts` → `langchain_core.prompts`**, and **`langchain.schema.messages` → `langchain_core.messages`**.
+- **`transformers 5.x` CLIP output**: `CLIPModel.get_text_features()` / `get_image_features()` return `BaseModelOutputWithPooling` → handled via `.pooler_output`.
+- **`langgraph-cli` + `chromadb`**: `opentelemetry-exporter-otlp-proto-grpc` aligned to `1.45.3` so both `langgraph dev` and `langchain_chroma` run with zero conflicts.
+- **LangSmith precedence**: `LANGSMITH_*` env vars override legacy `LANGCHAIN_*` vars in `langsmith 0.18+`; `11-QnA_Chatbot/2-OpenAI Chatbot/app.py` sets both so traces land in the intended project.
+- **Empty/scanned PDF guard**: `13-ChatbotWithHistory/4.1-RAG Q&A Conversation/app.py` stops gracefully with a helpful message instead of crashing when a PDF has no extractable text.
+
+---
+
+<div align="center">
+
+**Built while exploring GenAI, RAG, and Agentic AI systems**
+
+<a href="https://github.com/subham-235/Langchain_Tutorial/stargazers">
+  <img src="https://img.shields.io/github/stars/subham-235/Langchain_Tutorial?style=social" alt="GitHub Stars"/>
+</a>
+&nbsp;
+<a href="https://github.com/subham-235/Langchain_Tutorial/network/members">
+  <img src="https://img.shields.io/github/forks/subham-235/Langchain_Tutorial?style=social" alt="GitHub Forks"/>
+</a>
+
+<!-- Animated Wave Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:4f46e5,100:0f172a&height=120&section=footer" alt="Footer Wave"/>
+
+</div>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-label="Animated RAG and Agentic LangGraph Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="flowPath" d="M 110 110 L 810 110"/>
+    <path id="loopPath" d="M 760 142 C 760 192, 460 192, 460 142"/>
+  </defs>
+
+  <!-- Background card -->
+  <rect x="2" y="2" width="916" height="216" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Subtle animated grid shimmer -->
+  <g opacity="0.12" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="55" x2="920" y2="55"/>
+    <line x1="0" y1="165" x2="920" y2="165"/>
+    <line x1="184" y1="0" x2="184" y2="220"/>
+    <line x1="368" y1="0" x2="368" y2="220"/>
+    <line x1="552" y1="0" x2="552" y2="220"/>
+    <line x1="736" y1="0" x2="736" y2="220"/>
+  </g>
+
+  <!-- Title -->
+  <text x="460" y="34" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.8">
+    END-TO-END RAG &amp; AGENTIC LANGGRAPH PIPELINE
+  </text>
+
+  <!-- Main track -->
+  <line x1="110" y1="110" x2="810" y2="110" stroke="url(#lineGrad)" stroke-width="3" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Memory / ReAct feedback arc -->
+  <path d="M 760 142 C 760 192, 460 192, 460 142" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="6 6" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" from="0" to="24" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+  <text x="610" y="198" text-anchor="middle" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="500">
+    Chat History &amp; Tool-Call Loop (LangGraph State)
+  </text>
+
+  <!-- Animated traveling packets -->
+  <circle r="5" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 110 110 L 810 110"/>
+  </circle>
+  <circle r="4.5" fill="#34d399" filter="url(#glow)">
+    <animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite" path="M 110 110 L 810 110"/>
+  </circle>
+  <circle r="4.5" fill="#f472b6" filter="url(#glow)">
+    <animateMotion dur="3.6s" begin="2.4s" repeatCount="indefinite" path="M 110 110 L 810 110"/>
+  </circle>
+  <circle r="4" fill="#c084fc" filter="url(#glow)">
+    <animateMotion dur="3.0s" repeatCount="indefinite" path="M 760 142 C 760 192, 460 192, 460 142"/>
+  </circle>
+
+  <!-- Node 1: Loaders -->
+  <g transform="translate(40, 74)">
+    <rect width="120" height="72" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.8">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="60" y="30" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. Ingest</text>
+    <text x="60" y="48" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">PDF · Web · Text</text>
+    <text x="60" y="61" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">PyPDF · PyMuPDF</text>
+  </g>
+
+  <!-- Node 2: Split & Embed -->
+  <g transform="translate(220, 74)">
+    <rect width="120" height="72" rx="12" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.8">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.8s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="60" y="30" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. Embed</text>
+    <text x="60" y="48" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Splitters · Vectors</text>
+    <text x="60" y="61" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">HF MiniLM · CLIP</text>
+  </g>
+
+  <!-- Node 3: Retrieve -->
+  <g transform="translate(400, 74)">
+    <rect width="120" height="72" rx="12" fill="#3b0764" stroke="#a855f7" stroke-width="1.8">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.8s" begin="1.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="60" y="30" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. Retrieve</text>
+    <text x="60" y="48" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">FAISS · Chroma</text>
+    <text x="60" y="61" text-anchor="middle" fill="#d8b4fe" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">Tavily Search</text>
+  </g>
+
+  <!-- Node 4: Reason & Act -->
+  <g transform="translate(580, 74)">
+    <rect width="120" height="72" rx="12" fill="#4c1d95" stroke="#e879f9" stroke-width="1.8">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.8s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="60" y="30" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. Reason</text>
+    <text x="60" y="48" text-anchor="middle" fill="#f5d0fe" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Groq · Gemini</text>
+    <text x="60" y="61" text-anchor="middle" fill="#f0abfc" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">Tools · HITL</text>
+  </g>
+
+  <!-- Node 5: UI & Trace -->
+  <g transform="translate(760, 74)">
+    <rect width="120" height="72" rx="12" fill="#064e3b" stroke="#34d399" stroke-width="1.8">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.8s" begin="2.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="60" y="30" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">5. Deploy</text>
+    <text x="60" y="48" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Streamlit · Studio</text>
+    <text x="60" y="61" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">FastAPI · LangSmith</text>
+  </g>
+</svg>
