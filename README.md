@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:4f46e5,100:06b6d4&height=210&section=header&text=LangChain%20%26%20LangGraph%20Lab&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=From%20Data%20Ingestion%20%E2%86%92%20RAG%20%E2%86%92%20Agentic%20AI%20%E2%86%92%20Production%20Apps&descAlignY=60&descSize=17" alt="LangChain and LangGraph Lab Banner"/>
+<!-- Animated Local Wave Header -->
+<img width="100%" src="./assets/header.svg" alt="LangChain and LangGraph Lab Banner"/>
 
 <!-- Animated Typing Tagline -->
 <a href="https://github.com/subham-235/Langchain_Tutorial">
@@ -186,7 +186,7 @@ Activate `venv311` first so short commands (`streamlit`, `langgraph`) work anywh
   <img src="https://img.shields.io/github/forks/subham-235/Langchain_Tutorial?style=social" alt="GitHub Forks"/>
 </a>
 
-<!-- Animated Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:4f46e5,100:0f172a&height=120&section=footer" alt="Footer Wave"/>
+<!-- Animated Local Wave Footer -->
+<img width="100%" src="./assets/footer.svg" alt="Footer Wave"/>
 
 </div>

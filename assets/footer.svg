@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4">
+        <animate attributeName="stop-color" values="#06b6d4;#10b981;#38bdf8;#06b6d4" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#4f46e5">
+        <animate attributeName="stop-color" values="#4f46e5;#6d28d9;#0284c7;#4f46e5" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e1b4b;#0f172a" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="ftrClip">
+      <rect width="1200" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ftrClip)">
+    <path fill="url(#ftrGrad)" opacity="0.35">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,45 Q300,5 600,45 T1200,40 L1200,110 L0,110 Z;
+                M0,35 Q300,70 600,30 T1200,50 L1200,110 L0,110 Z;
+                M0,45 Q300,5 600,45 T1200,40 L1200,110 L0,110 Z"/>
+    </path>
+    <path fill="url(#ftrGrad)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,60 Q300,25 600,60 T1200,55 L1200,110 L0,110 Z;
+                M0,50 Q300,82 600,48 T1200,65 L1200,110 L0,110 Z;
+                M0,60 Q300,25 600,60 T1200,55 L1200,110 L0,110 Z"/>
+    </path>
+  </g>
+</svg>

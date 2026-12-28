@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="LangChain and LangGraph Lab Banner">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e1b4b;#0f172a" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#4f46e5">
+        <animate attributeName="stop-color" values="#4f46e5;#6d28d9;#0284c7;#4f46e5" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#06b6d4">
+        <animate attributeName="stop-color" values="#06b6d4;#10b981;#38bdf8;#06b6d4" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect width="1200" height="220" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Back wave -->
+    <path fill="url(#hdrGrad)" opacity="0.35">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,0 L1200,0 L1200,180 Q900,225 600,175 T0,185 Z;
+                M0,0 L1200,0 L1200,190 Q900,150 600,190 T0,170 Z;
+                M0,0 L1200,0 L1200,180 Q900,225 600,175 T0,185 Z"/>
+    </path>
+
+    <!-- Main animated wave -->
+    <path fill="url(#hdrGrad)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,0 L1200,0 L1200,155 Q900,205 600,155 T0,165 Z;
+                M0,0 L1200,0 L1200,170 Q900,130 600,175 T0,150 Z;
+                M0,0 L1200,0 L1200,155 Q900,205 600,155 T0,165 Z"/>
+    </path>
+
+    <!-- Floating ambient particles -->
+    <circle cx="140" cy="70" r="3" fill="#e0f2fe" opacity="0.7" filter="url(#softGlow)">
+      <animate attributeName="cy" values="70;52;70" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="280" cy="125" r="2.2" fill="#a5f3fc" opacity="0.6">
+      <animate attributeName="cy" values="125;105;125" dur="5.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="5.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="60" r="3.2" fill="#c4b5fd" opacity="0.7" filter="url(#softGlow)">
+      <animate attributeName="cy" values="60;80;60" dur="4.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1070" cy="110" r="2.6" fill="#6ee7b7" opacity="0.7" filter="url(#softGlow)">
+      <animate attributeName="cy" values="110;90;110" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="40" r="1.8" fill="#ffffff" opacity="0.6">
+      <animate attributeName="cy" values="40;56;40" dur="5.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Title -->
+    <text x="600" y="92" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="0.8">
+      LangChain &amp; LangGraph Lab
+      <animate attributeName="opacity" values="0.92;1;0.92" dur="3s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="128" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="1.2">
+      Data Ingestion  &#x2192;  RAG  &#x2192;  Agentic AI  &#x2192;  Production Apps
+    </text>
+  </g>
+</svg>
